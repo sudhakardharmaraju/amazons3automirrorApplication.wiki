@@ -1,3 +1,5 @@
+![S3 application screenshot](https://drive.google.com/open?id=0B1GT1AfrvtDKVmhaTWRmSURKX1E)
+
 #Welcome to the AmazonS3AutoMirrorApplication wiki!
 
 A utility for mirroring content from local disk PC to Amazon S3 bucket by manulSYNC/AutoSYNC
