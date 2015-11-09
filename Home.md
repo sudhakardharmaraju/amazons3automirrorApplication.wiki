@@ -1,4 +1,4 @@
-![S3 application screenshot](https://drive.google.com/open?id=0B1GT1AfrvtDKVmhaTWRmSURKX1E)
+![S3 application screenshot](blob:https%3A//drive.google.com/d9587b39-dd93-4ad6-a423-8e36ac6a9ddf)
 
 #Welcome to the AmazonS3AutoMirrorApplication wiki!
 
